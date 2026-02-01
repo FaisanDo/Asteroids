@@ -45,7 +45,7 @@ def main():
             for obj2 in shots:
                 if obj.collides_with(obj2):
                     log_event("asteroid_shot")
-                    obj.kill()
+                    obj.split()
                     obj2.kill()
 
         for obj in asteroids:
